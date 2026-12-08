@@ -8,7 +8,7 @@ A one-sentence program that writes one line of advice for someone starting over.
 
 ## The line
 
-> Pack one box, make one call, forgive one mistake — starting over is just the next small thing done well.
+> Pack one box, make one call, forgive yourself first — the heaviest box is the one you forgive.
 
 ## How it works
 

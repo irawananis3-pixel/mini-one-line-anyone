@@ -5,9 +5,11 @@ import os
 # 5) craft (concise, rhythmic, easy to remember).
 # The line below keeps a triplet of small things a person can do today
 # (pack, call, forgive) and closes on the insight that the hardest
-# person to forgive is yourself -- the emotional weight is the
-# heaviest box you carry. No journey/chapter/silver-lining cliche.
-ENTRY = "Pack one box, make one call, forgive yourself \u2014 the heaviest box is the one you forgive."
+# person to forgive is yourself -- and that forgiving yourself comes
+# FIRST, before anything else in a fresh start. The echo
+# "forgive ... you forgive" carries the warmth. No journey/chapter/
+# silver-lining cliche.
+ENTRY = "Pack one box, make one call, forgive yourself first \u2014 the heaviest box is the one you forgive."
 
 
 def main():

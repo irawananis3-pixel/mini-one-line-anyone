@@ -2,8 +2,9 @@ import os
 
 # One line of advice for someone starting over.
 # Three small actions a person can do today (pack, call, forgive),
-# closing on the insight that the emotional weight is the heaviest one.
-ENTRY = "Pack one box, make one call, forgive one mistake \u2014 the heaviest box is the one you forgive."
+# closing on the insight that the hardest person to forgive is yourself:
+# the emotional weight is the heaviest box you carry.
+ENTRY = "Pack one box, make one call, forgive yourself \u2014 the heaviest box is the one you forgive."
 
 
 def main():

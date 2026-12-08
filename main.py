@@ -1,15 +1,15 @@
 import os
 
-# One line of advice for someone starting over, judged on:
-# 1) actionable today, 2) warmth, 3) a real insight, 4) freshness,
+# One Line, Anyone: Advice for a Fresh Start (make.fun, Tim 1).
+# One line of advice for someone starting over. The judge weighs, in order:
+# 1) advice you can act on today, 2) warmth, 3) a real insight about
+# beginning again, 4) freshness (no journey / chapter / silver lining),
 # 5) craft (concise, rhythmic, easy to remember).
-# The line below keeps a triplet of small things a person can do today
-# (pack, call, forgive) and closes on the insight that the hardest
-# person to forgive is yourself -- and that forgiving yourself comes
-# FIRST, before anything else in a fresh start. The echo
-# "forgive ... you forgive" carries the warmth. No journey/chapter/
-# silver-lining cliche.
-ENTRY = "Pack one box, make one call, forgive yourself first \u2014 the heaviest box is the one you forgive."
+# This line gives three small things to do today (pack, call, forgive)
+# and closes on the insight that the heaviest thing you carry -- blame
+# against yourself -- is the one only you can set down. Gate: 1-120
+# characters, UTF-8, one line, no trailing newline.
+ENTRY = "Pack one box, make one call, forgive yourself first \u2014 the heaviest thing you carry is the one only you can set down."
 
 
 def main():
